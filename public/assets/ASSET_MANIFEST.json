@@ -1,0 +1,239 @@
+{
+  "project": "Embodied Intelligence \u2014 22-DOF Humanoid Arm",
+  "hero_asset": {
+    "path": "project/assets/hero-arm-studio.jpg",
+    "source": "image (6).jpg",
+    "section": "02 / Hero Section",
+    "caption": "Primary dark-studio humanoid robotic arm render for hero showcase"
+  },
+  "cad_and_fea_assets": [
+    {
+      "filename": "01-full-arm-assembly-iso.png",
+      "path": "project/assets/cad/01-full-arm-assembly-iso.png",
+      "source_slide": 9,
+      "dimensions_px": [
+        657,
+        636
+      ],
+      "bytes": 161115,
+      "recommended_section": "04 / Technology (Overview)",
+      "caption": "Full humanoid arm SolidWorks CAD assembly, isometric view"
+    },
+    {
+      "filename": "02-full-arm-assembly-extended.png",
+      "path": "project/assets/cad/02-full-arm-assembly-extended.png",
+      "source_slide": 10,
+      "dimensions_px": [
+        834,
+        711
+      ],
+      "bytes": 201485,
+      "recommended_section": "04 / Technology (Overview)",
+      "caption": "Full humanoid arm SolidWorks CAD assembly, extended profile"
+    },
+    {
+      "filename": "03-hand-and-fingers-cad.png",
+      "path": "project/assets/cad/03-hand-and-fingers-cad.png",
+      "source_slide": 11,
+      "dimensions_px": [
+        668,
+        659
+      ],
+      "bytes": 196257,
+      "recommended_section": "04 / Technology -> 01 Hand & Fingers",
+      "caption": "Anthropomorphic 5-finger hand CAD assembly with joint pivots"
+    },
+    {
+      "filename": "04-hand-tsa-tendon-routing.png",
+      "path": "project/assets/cad/04-hand-tsa-tendon-routing.png",
+      "source_slide": 12,
+      "dimensions_px": [
+        1117,
+        779
+      ],
+      "bytes": 346433,
+      "recommended_section": "04 / Technology -> 01 Hand & Fingers",
+      "caption": "Twisted-String Actuation (TSA) internal tendon routing through fingers"
+    },
+    {
+      "filename": "05-hand-knuckle-mechanism.png",
+      "path": "project/assets/cad/05-hand-knuckle-mechanism.png",
+      "source_slide": 14,
+      "dimensions_px": [
+        852,
+        682
+      ],
+      "bytes": 275802,
+      "recommended_section": "04 / Technology -> 01 Hand & Fingers",
+      "caption": "Internal knuckle servo and bevel-gear packaging inside palm"
+    },
+    {
+      "filename": "06-hand-knuckle-bevel-closeup.png",
+      "path": "project/assets/cad/06-hand-knuckle-bevel-closeup.png",
+      "source_slide": 14,
+      "dimensions_px": [
+        698,
+        649
+      ],
+      "bytes": 215690,
+      "recommended_section": "04 / Technology -> 01 Hand & Fingers",
+      "caption": "Close-up of knuckle bevel gear rotation mechanism"
+    },
+    {
+      "filename": "07-finger-thumb-gear-fea.png",
+      "path": "project/assets/cad/07-finger-thumb-gear-fea.png",
+      "source_slide": 15,
+      "dimensions_px": [
+        973,
+        525
+      ],
+      "bytes": 150304,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "SolidWorks von Mises FEA on thumb induction gear (max 0.405 MPa, 25.68 N tangential force)"
+    },
+    {
+      "filename": "08-wrist-assembly-cad.png",
+      "path": "project/assets/cad/08-wrist-assembly-cad.png",
+      "source_slide": 16,
+      "dimensions_px": [
+        677,
+        431
+      ],
+      "bytes": 57947,
+      "recommended_section": "04 / Technology -> 02 Wrist & Forearm",
+      "caption": "Wrist pitch/yaw mounting flange and housing CAD assembly"
+    },
+    {
+      "filename": "09-wrist-internal-servos-side.png",
+      "path": "project/assets/cad/09-wrist-internal-servos-side.png",
+      "source_slide": 17,
+      "dimensions_px": [
+        609,
+        491
+      ],
+      "bytes": 82009,
+      "recommended_section": "04 / Technology -> 02 Wrist & Forearm",
+      "caption": "Wrist internal actuation linkage and servo layout, side view"
+    },
+    {
+      "filename": "10-wrist-internal-servos-top.png",
+      "path": "project/assets/cad/10-wrist-internal-servos-top.png",
+      "source_slide": 17,
+      "dimensions_px": [
+        637,
+        507
+      ],
+      "bytes": 162520,
+      "recommended_section": "04 / Technology -> 02 Wrist & Forearm",
+      "caption": "Wrist internal radial actuator packaging, axial view"
+    },
+    {
+      "filename": "11-forearm-proximal-roll-cad.png",
+      "path": "project/assets/cad/11-forearm-proximal-roll-cad.png",
+      "source_slide": 18,
+      "dimensions_px": [
+        960,
+        1230
+      ],
+      "bytes": 388907,
+      "recommended_section": "04 / Technology -> 02 Wrist & Forearm",
+      "caption": "Redesigned rotating forearm shell with proximal elbow-mounted roll actuator (\u00b1180 deg)"
+    },
+    {
+      "filename": "12-forearm-shell-fea.png",
+      "path": "project/assets/cad/12-forearm-shell-fea.png",
+      "source_slide": 19,
+      "dimensions_px": [
+        1450,
+        1036
+      ],
+      "bytes": 498776,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "Forearm rotating shell and drive shaft FEA displacement plot"
+    },
+    {
+      "filename": "13-elbow-shoulder-labeled-cad.jpg",
+      "path": "project/assets/cad/13-elbow-shoulder-labeled-cad.jpg",
+      "source_slide": 20,
+      "dimensions_px": [
+        1320,
+        770
+      ],
+      "bytes": 70971,
+      "recommended_section": "04 / Technology -> 03 Elbow",
+      "caption": "Upper arm, linear actuator, elbow pivot, and shoulder bevel gear callout diagram"
+    },
+    {
+      "filename": "14-elbow-linear-actuator-fbd.png",
+      "path": "project/assets/cad/14-elbow-linear-actuator-fbd.png",
+      "source_slide": 21,
+      "dimensions_px": [
+        1008,
+        736
+      ],
+      "bytes": 179242,
+      "recommended_section": "06 / Engineering & Validation (Calculations)",
+      "caption": "Elbow linear actuator sizing diagram (7.20 N*m moment, 0.025 m moment arm, 288 N force)"
+    },
+    {
+      "filename": "15-shoulder-differential-cad.png",
+      "path": "project/assets/cad/15-shoulder-differential-cad.png",
+      "source_slide": 23,
+      "dimensions_px": [
+        1536,
+        1024
+      ],
+      "bytes": 1667322,
+      "recommended_section": "04 / Technology -> 04 Shoulder",
+      "caption": "3-DOF differential bevel gear shoulder housing (M1, M2, M3, G1, G2, G3)"
+    },
+    {
+      "filename": "16-bevel-gear-fea-setup.png",
+      "path": "project/assets/cad/16-bevel-gear-fea-setup.png",
+      "source_slide": 24,
+      "dimensions_px": [
+        887,
+        467
+      ],
+      "bytes": 207997,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "Shoulder bevel gear FEA setup (18.7 N*m torque, 2x226 N opposing tooth flank loads, 1,603,036 elements)"
+    },
+    {
+      "filename": "17-bevel-gear-fea-von-mises.png",
+      "path": "project/assets/cad/17-bevel-gear-fea-von-mises.png",
+      "source_slide": 25,
+      "dimensions_px": [
+        857,
+        553
+      ],
+      "bytes": 254518,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "Shoulder bevel gear von Mises stress distribution (20.09 MPa peak)"
+    },
+    {
+      "filename": "18-bevel-gear-fea-fos.png",
+      "path": "project/assets/cad/18-bevel-gear-fea-fos.png",
+      "source_slide": 25,
+      "dimensions_px": [
+        880,
+        497
+      ],
+      "bytes": 266207,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "Shoulder bevel gear Factor of Safety distribution (minimum FOS 2.986)"
+    },
+    {
+      "filename": "19-bevel-gear-fea-displacement.png",
+      "path": "project/assets/cad/19-bevel-gear-fea-displacement.png",
+      "source_slide": 25,
+      "dimensions_px": [
+        828,
+        592
+      ],
+      "bytes": 217526,
+      "recommended_section": "06 / Engineering & Validation (FEA)",
+      "caption": "Shoulder bevel gear resultant displacement distribution (0.481 mm peak)"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Surface palette */
+  --bg-canvas: #07090D;
+  --bg-elevated: #0C1017;
+  --bg-panel: #111722;
+  --bg-hover: #161E2C;
+  --cad-plate-bg: #E2E6EC;
+
+  /* Typography hierarchy (muted/planned tuned to #7C889C for AA legibility on obsidian) */
+  --text-primary: #F2F5F9;
+  --text-secondary: #9CA7B8;
+  --text-muted: #7C889C;
+
+  /* Accents & structural hairlines */
+  --accent-steel: #5B8EC9;
+  --accent-steel-blue: #5B8EC9;
+  --accent-steel-bright: #7FAEE3;
+  --accent-steel-blue-bright: #7FAEE3;
+  --accent-steel-subtle: rgba(91, 142, 201, 0.14);
+  --accent-steel-blue-subtle: rgba(91, 142, 201, 0.14);
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --grid-line: rgba(127, 174, 227, 0.045);
+
+  /* Semantic status indicators */
+  --status-active: #10B981;
+  --status-in-dev: #D97706;
+  --status-planned: #7C889C;
+
+  /* Typography tokens */
+  --font-display: 'Inter', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --display-tracking: -0.035em;
+  --display-line-height: 1.04;
+  --micro-label-min-px: 11px;
+
+  /* Geometry tokens */
+  --radius-frame: 2px;
+  --radius-button: 2px;
+  --border-width: 1px;
+  --max-content-width: 1320px;
+  --section-padding-y-desktop: 96px;
+  --section-padding-y-mobile: 64px;
+
+  /* Motion tokens */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-reveal-ms: 550ms;
+  --parallax-max-deg: 3deg;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--accent-steel-subtle);
+    color: var(--text-primary);
+  }
+
+  :focus-visible {
+    outline: 1px solid #7FAEE3;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle 1px architectural engineering coordinate grid at 64px spacing */
+.cad-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: -1px -1px;
+}
+
+/* Calibrated drafting plate surface for SolidWorks CAD and FEA exports */
+.cad-plate-surface {
+  position: relative;
+  background-color: #E2E6EC;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-frame);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimalist precision range sliders (1px hairline track, sharp 1px-radius thumb) */
+input[type='range'],
+.cad-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range']:focus-visible,
+.cad-range:focus-visible {
+  outline: 1px solid #7FAEE3;
+  outline-offset: 3px;
+}
+
+input[type='range']::-webkit-slider-runnable-track,
+.cad-range::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-strong);
+  border-radius: 0;
+}
+
+input[type='range']::-webkit-slider-thumb,
+.cad-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 14px;
+  margin-top: -6.5px;
+  background-color: #7FAEE3;
+  border: 1px solid #07090D;
+  border-radius: 1px;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+input[type='range']:hover::-webkit-slider-thumb,
+.cad-range:hover::-webkit-slider-thumb {
+  background-color: #F2F5F9;
+}
+
+input[type='range']:active::-webkit-slider-thumb,
+.cad-range:active::-webkit-slider-thumb {
+  background-color: #7FAEE3;
+  transform: scaleY(1.1);
+}
+
+input[type='range']::-moz-range-track,
+.cad-range::-moz-range-track {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-strong);
+  border: none;
+  border-radius: 0;
+}
+
+input[type='range']::-moz-range-thumb,
+.cad-range::-moz-range-thumb {
+  width: 10px;
+  height: 14px;
+  background-color: #7FAEE3;
+  border: 1px solid #07090D;
+  border-radius: 1px;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+input[type='range']:hover::-moz-range-thumb,
+.cad-range:hover::-moz-range-thumb {
+  background-color: #F2F5F9;
+}
+
+input[type='range']:active::-moz-range-thumb,
+.cad-range:active::-moz-range-thumb {
+  background-color: #7FAEE3;
+  transform: scaleY(1.1);
+}
+
+/* Hairline pulse indicator for active development status dot */
+@keyframes status-hairline-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.status-dot-pulse {
+  position: relative;
+  display: inline-block;
+}
+
+.status-dot-pulse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 1px solid currentColor;
+  animation: status-hairline-pulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  pointer-events: none;
+}
+
+/* Animated signal-flow pulse along hairline SVG schematic paths */
+@keyframes signal-pulse-flow {
+  0% {
+    stroke-dashoffset: 64;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.signal-pulse-line {
+  stroke-dasharray: 14 50;
+  animation: signal-pulse-flow 2.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Wave (f): Editorial typography balance & keyboard focus legibility */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+:focus-visible {
+  outline: 2px solid #7FAEE3;
+  outline-offset: 2px;
+}
