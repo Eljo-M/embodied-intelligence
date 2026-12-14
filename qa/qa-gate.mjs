@@ -58,6 +58,14 @@ async function run() {
     await page.goto(TARGET, { waitUntil: 'networkidle', timeout: 30000 });
     await page.waitForTimeout(500);
 
+    // Load below-the-fold images before checking their dimensions.
+    await page.evaluate(async () => {
+      await Promise.allSettled(Array.from(document.images, (image) => {
+        image.loading = 'eager';
+        return image.decode();
+      }));
+    });
+
     // Check broken images, horizontal overflow, and locked content invariants
     const domAudit = await page.evaluate(() => {
       const brokenImgs = Array.from(document.querySelectorAll('img'))
